@@ -1,6 +1,6 @@
 - type: entity
   name: BaseSMG
-  parent: BaseItem
+  parent: [BaseItem, BaseGunWieldable] #Eclipse, Wieldable
   id: BaseWeaponSubMachineGun
   description: A rooty tooty point and shooty.
   abstract: true
@@ -15,17 +15,23 @@
     - Back
     - suitStorage
   - type: AmmoCounter
+  - type: GunWieldBonus
+    minAngle: -2
+    maxAngle: -15
+    angleIncrease: -2
+    angleDecay: 8
   - type: Gun
-    minAngle: 2
-    maxAngle: 16
-    fireRate: 8
+    minAngle: 5
+    maxAngle: 45
+    fireRate: 10
     burstFireRate: 8
-    angleIncrease: 3
-    angleDecay: 16
+    angleIncrease: 4
+    angleDecay: 8
     selectedMode: FullAuto
     projectileSpeed: 50 # Mono
     availableModes:
     - SemiAuto
+    - Burst
     - FullAuto
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/smg.ogg

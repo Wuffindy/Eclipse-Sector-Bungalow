@@ -15,11 +15,21 @@
     - Back
     - suitStorage
   - type: AmmoCounter
+  - type: GunWieldBonus
+    minAngle: -8
+    maxAngle: -20 
+    angleIncrease: -4
+    angleDecay: 12
   - type: Gun
-    fireRate: 5
-    projectileSpeed: 55 # Mono
+    minAngle: 10
+    maxAngle: 45
+    fireRate: 6
+    burstFireRate: 8
+    angleIncrease: 7
+    angleDecay: 4
     selectedMode: FullAuto
     availableModes:
+      - SemiAuto
       - FullAuto
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/batrifle.ogg

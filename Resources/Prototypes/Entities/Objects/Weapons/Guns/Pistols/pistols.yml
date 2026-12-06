@@ -1,7 +1,7 @@
 - type: entity
   name: BasePistol
   parent: BaseItem
-  id: BaseWeaponPistol
+  id: [BaseWeaponPistol, BaseGunWieldable] #Eclipse, Wieldable
   description: A rooty tooty point and shooty.
   abstract: true
   components:
@@ -25,12 +25,22 @@
     slots:
     - suitStorage
     - Belt
+  - type: GunWieldBonus
+    minAngle: -1
+    maxAngle: -10
+    angleIncrease: -2
+    angleDecay: 4
   - type: Gun
+    minAngle: 3
+    maxAngle: 18
     fireRate: 6
+    burstFireRate: 8
+    angleIncrease: 4
+    angleDecay: 6
     selectedMode: SemiAuto
     availableModes:
       - SemiAuto
-      - FullAuto
+      - Burst
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/pistol.ogg
     projectileSpeed: 40 # Mono
