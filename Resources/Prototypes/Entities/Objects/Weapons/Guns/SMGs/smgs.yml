@@ -15,6 +15,7 @@
     - Back
     - suitStorage
   - type: AmmoCounter
+  # Eclispe Start, Wieldable Stats
   - type: GunWieldBonus
     minAngle: -2
     maxAngle: -15
@@ -27,15 +28,15 @@
     burstFireRate: 8
     angleIncrease: 4
     angleDecay: 8
+    projectileSpeed: 40
     selectedMode: FullAuto
-    projectileSpeed: 50 # Mono
     availableModes:
     - SemiAuto
-    - Burst
     - FullAuto
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/smg.ogg
     defaultDirection: 1, 0
+  # Eclispe End
   - type: ChamberMagazineAmmoProvider
     soundRack:
       path: /Audio/Weapons/Guns/Cock/smg_cock.ogg

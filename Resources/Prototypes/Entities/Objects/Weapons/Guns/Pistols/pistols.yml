@@ -25,6 +25,7 @@
     slots:
     - suitStorage
     - Belt
+  # Eclispe Start, Wieldable Stats
   - type: GunWieldBonus
     minAngle: -1
     maxAngle: -10
@@ -37,13 +38,13 @@
     burstFireRate: 8
     angleIncrease: 4
     angleDecay: 6
+    projectileSpeed: 40
     selectedMode: SemiAuto
     availableModes:
       - SemiAuto
-      - Burst
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/pistol.ogg
-    projectileSpeed: 40 # Mono
+# Eclispe End
   - type: ChamberMagazineAmmoProvider
     soundRack:
       path: /Audio/Weapons/Guns/Cock/pistol_cock.ogg

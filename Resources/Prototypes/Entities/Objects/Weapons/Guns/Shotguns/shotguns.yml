@@ -1,6 +1,6 @@
 - type: entity
   name: BaseWeaponShotgun
-  parent: BaseItem
+  parent: [BaseItem, BaseGunWieldable] #Eclipse, Wieldable
   id: BaseWeaponShotgun
   description: A rooty tooty point and shooty.
   abstract: true
@@ -19,6 +19,8 @@
     - Back
     - suitStorage
   - type: AmmoCounter
+  - type: GunSpreadModifier # Eclipse
+    spread: 1
   - type: Gun
     fireRate: 2
     projectileSpeed: 40 # Mono
@@ -30,6 +32,7 @@
     soundEmpty:
       path: /Audio/Weapons/Guns/Empty/empty.ogg
   - type: BallisticAmmoProvider
+    autoCycle: false # Eclipse, Convert shotguns to manual pump (Remove if too difficult/make upgrades no need to pump)
     whitelist:
       tags:
       - ShellShotgun12_gaugeBuckshot

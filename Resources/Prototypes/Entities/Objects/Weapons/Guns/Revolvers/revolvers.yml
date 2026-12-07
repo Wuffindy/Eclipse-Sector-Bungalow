@@ -1,6 +1,6 @@
 - type: entity
   name: BaseWeaponRevolver
-  parent: BaseItem
+  parent: [BaseItem, BaseGunWieldable] #Eclipse, Wieldable
   id: BaseWeaponRevolver
   description: A rooty tooty point and shooty.
   abstract: true
@@ -22,14 +22,25 @@
     - suitStorage
     - Belt
   - type: AmmoCounter
+  # Eclispe Start, Wieldable Stats
+  - type: GunWieldBonus
+    minAngle: -1
+    maxAngle: -6
+    angleIncrease: -2
+    angleDecay: 4
   - type: Gun
+    minAngle: 3
+    maxAngle: 12
+    fireRate: 3
+    angleIncrease: 5
+    angleDecay: 6
+    projectileSpeed: 50
     selectedMode: SemiAuto
-    fireRate: 1.5
     availableModes:
-    - SemiAuto
+      - SemiAuto
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/revolver.ogg
-    projectileSpeed: 45 # Mono
+  # Eclispe End
   - type: UseDelay
     delay: 0.66
   - type: ContainerContainer

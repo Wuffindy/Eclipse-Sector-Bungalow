@@ -15,6 +15,7 @@
     - Back
     - suitStorage
   - type: AmmoCounter
+  # Eclispe Start, Wieldable Stats
   - type: GunWieldBonus
     minAngle: -8
     maxAngle: -20 
@@ -27,12 +28,14 @@
     burstFireRate: 8
     angleIncrease: 7
     angleDecay: 4
+    projectileSpeed: 50
     selectedMode: FullAuto
     availableModes:
       - SemiAuto
       - FullAuto
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/batrifle.ogg
+  # Eclispe End
   - type: ChamberMagazineAmmoProvider
     soundRack:
       path: /Audio/Weapons/Guns/Cock/sf_rifle_cock.ogg
