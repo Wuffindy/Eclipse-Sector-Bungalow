@@ -1,7 +1,7 @@
 - type: entity
   name: BasePistol
-  parent: BaseItem
-  id: [BaseWeaponPistol, BaseGunWieldable] #Eclipse, Wieldable
+  parent: [BaseItem, BaseGunWieldable] #Eclipse, Wieldable
+  id: BaseWeaponPistol
   description: A rooty tooty point and shooty.
   abstract: true
   components:

@@ -1,4 +1,4 @@
-- type: entity
+- type: entity # Placeholder Idea
   name: Glock (9x19mm)
   parent: BaseWeaponPistol
   id: WeaponPistolGlock
@@ -30,7 +30,7 @@
     containers:
       gun_magazine: !type:ContainerSlot
       gun_chamber: !type:ContainerSlot
-  - type: StaticPrice # Mono - 200 from frontier 1k
+  - type: StaticPrice
     price: 200
   - type: Gun
     minAngle: 2
@@ -44,7 +44,7 @@
     soundGunshot:
       path: /Audio/_Mono/Weapons/Guns/SmallArms/Gunshots/viper_fire.ogg
 
-- type: entity #Placeholder Idea, WIP
+- type: entity # Placeholder Idea
   name: Berreta (.45 ACP)
   parent: BaseWeaponPistol
   id: WeaponPistolBeretta
@@ -65,8 +65,8 @@
     - SemiAuto
     soundGunshot:
       path: /Audio/_DV/Weapons/Guns/Gunshots/universal.ogg
-  - type: PirateBountyItem # Frontier
-    id: WeaponPistolMk58 # Frontier
+  - type: PirateBountyItem
+    id: WeaponPistolMk58
   - type: ItemSlots
     slots:
       gun_magazine:
@@ -87,50 +87,52 @@
         whitelist:
           tags:
             - Cartridge45_ACPFMJ
-  - type: StaticPrice # Mono
+  - type: StaticPrice
     price: 150
 
-- type: entity #Placeholder Idea, WIP
-  name: Deag (.45 magnum)
-  parent: BaseWeaponPistol
-  id: WeaponPistolDeag
-  description: The sidearm of any self respecting officer. Comes in .45 magnum, the lord's caliber.
-  components:
-  - type: Sprite
-    sprite: Objects/Weapons/Guns/Pistols/N1984.rsi
-    layers:
-    - state: base
-      map: ["enum.GunVisualLayers.Base"]
-    - state: mag-0
-      map: ["enum.GunVisualLayers.Mag"]
-  - type: Clothing
-    sprite: Objects/Weapons/Guns/Pistols/N1984.rsi
-  - type: Gun
-    minAngle: 2
-    maxAngle: 40
-    angleIncrease: 15
-    angleDecay: 10
-    fireRate: 4.5
-    availableModes:
-    - SemiAuto
-    soundGunshot:
-      path: /Audio/Weapons/Guns/Gunshots/mateba.ogg
-  - type: ItemSlots
-    slots:
-      gun_magazine:
-        name: Magazine
-        startingItem: Magazine45_magnumPistolFMJ
-        insertSound: /Audio/Weapons/Guns/MagIn/pistol_magin.ogg
-        ejectSound: /Audio/Weapons/Guns/MagOut/pistol_magout.ogg
-        priority: 2
-        whitelist:
-          tags:
-            - Magazine45_magnumPistolFMJ
-        whitelistFailPopup: gun-magazine-whitelist-fail
-      gun_chamber:
-        name: Chamber
-        startingItem: Cartridge45_magnumFMJ
-        priority: 1
-        whitelist:
-          tags:
-            - Cartridge45_magnumFMJ
+#no magnum till convertion to .357 Magnumum from .45
+
+# - type: entity #Placeholder Idea, 
+#   name: Deag (.45 magnum)
+#   parent: BaseWeaponPistol
+#   id: WeaponPistolDeag
+#   description: The sidearm of any self respecting officer. Comes in .45 magnum, the lord's caliber.
+#   components:
+#   - type: Sprite
+#     sprite: Objects/Weapons/Guns/Pistols/N1984.rsi
+#     layers:
+#     - state: base
+#       map: ["enum.GunVisualLayers.Base"]
+#     - state: mag-0
+#       map: ["enum.GunVisualLayers.Mag"]
+#   - type: Clothing
+#     sprite: Objects/Weapons/Guns/Pistols/N1984.rsi
+#   - type: Gun
+#     minAngle: 2
+#     maxAngle: 40
+#     angleIncrease: 15
+#     angleDecay: 10
+#     fireRate: 4.5
+#     availableModes:
+#     - SemiAuto
+#     soundGunshot:
+#       path: /Audio/Weapons/Guns/Gunshots/mateba.ogg
+#   - type: ItemSlots
+#     slots:
+#       gun_magazine:
+#         name: Magazine
+#         startingItem: Magazine45_magnumPistolFMJ
+#         insertSound: /Audio/Weapons/Guns/MagIn/pistol_magin.ogg
+#         ejectSound: /Audio/Weapons/Guns/MagOut/pistol_magout.ogg
+#         priority: 2
+#         whitelist:
+#           tags:
+#             - Magazine45_magnumPistolFMJ
+#         whitelistFailPopup: gun-magazine-whitelist-fail
+#       gun_chamber:
+#         name: Chamber
+#         startingItem: Cartridge45_magnumFMJ
+#         priority: 1
+#         whitelist:
+#           tags:
+#             - Cartridge45_magnumFMJ

@@ -1,0 +1,39 @@
+# Base Break Action type weapon
+- type: entity
+  parent: [BaseItem, BaseGunWieldable]
+  id: BaseWeaponBreakAction
+  description: Break action weapons, originially for Double Barrel but expanded upon for 
+  abstract: true
+  components:
+  - type: AmmoCounter
+  - type: Gun
+    fireRate: 4
+    projectileSpeed: 45
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/shotgun.ogg
+    soundEmpty:
+      path: /Audio/Weapons/Guns/Empty/empty.ogg
+  - type: ContainerContainer
+    containers:
+      revolver-ammo: !type:Container
+  - type: RevolverAmmoProvider
+    whitelist:
+      tags:
+        - ShellShotgun12_gaugeBuckshot
+    mayTransfer: true
+    proto: ShellShotgun12_gaugeBuckshot
+    capacity: 2
+    chambers: [ True, True ]
+    ammoSlots: [ null, null ]
+    soundEject:
+      path: /Audio/Weapons/Guns/MagOut/smg_magout.ogg
+    soundInsert:
+      path: /Audio/Weapons/Guns/MagIn/shotgun_insert.ogg
+  - type: StaticPrice
+    price: 500
+  - type: ItemTax
+    taxAccounts:
+      TDF: 0.2

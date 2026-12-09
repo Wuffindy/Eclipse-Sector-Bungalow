@@ -7,7 +7,7 @@
   - type: Sprite
   - type: AltFireMelee
   - type: MeleeWeapon
-    attackRate: 0.5
+    attackRate: 1
     damage:
       types:
        Blunt: 10
@@ -15,10 +15,31 @@
     wideAnimationRotation: -90
     animation: WeaponArcThrust
     soundHit:
-      collection: MetalThud
+      path: /Audio/_Eclipse/Weapons/gun_bash.ogg
+      params:
+        variation: 0.2
 
 - type: entity
-  id: BaseGunMeleeWield
+  id: BaseGunMeleeLight
+  abstract: true
+  components:
+  - type: Sprite
+  - type: AltFireMelee
+  - type: MeleeWeapon
+    attackRate: 1
+    damage:
+      types:
+       Blunt: 10
+    angle: 0
+    wideAnimationRotation: -90
+    animation: WeaponArcThrust
+    soundHit:
+      path: /Audio/_Eclipse/Weapons/gun_bash.ogg
+      params:
+        variation: 0.2
+
+- type: entity
+  id: BaseGunMeleeHeavy
   abstract: true
   components:
   - type: Sprite
@@ -26,16 +47,19 @@
     attackType: Heavy
   - type: MeleeRequiresWield
   - type: MeleeWeapon
-    heavyStaminaCost: 15
+    heavyStaminaCost: 16
     attackRate: 0.8
     damage:
       types:
        Blunt: 16
-    angle: 0
+    range: 1.2
+    angle: 90
     wideAnimationRotation: 0
-    animation: WeaponArcThrust
+    animation: WeaponArcSlash
     soundHit:
-      collection: MetalThud
+      path: /Audio/_Eclipse/Weapons/gun_bash.ogg
+      params:
+        variation: 0.2
 
 #  - type: AltFireMelee # Goobstation V
 #    attackType: Heavy
