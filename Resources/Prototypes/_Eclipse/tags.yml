@@ -1,0 +1,11 @@
+- type: Tag
+  id: CartridgeCoilgun
+
+- type: Tag
+  id: MagazineCoilPistol
+
+- type: Tag
+  id: MagazineCoil
+
+- type: Tag
+  id: MagazineCoilBox

@@ -1,0 +1,31 @@
+- type: entity
+  id: BaseCartridgeCoilgun
+  name: coil slug
+  parent: BaseCartridge
+  description: basic ferromagnetic metal slugs for coil gun usage
+  abstract: true
+  components:
+  - type: Tag
+    tags:
+    - Cartridge
+    - CartridgeCoilgun
+  - type: CartridgeAmmo
+    proto: BulletCoilgun
+    deleteOnSpawn: true
+  - type: Sprite
+    noRot: false
+    sprite: _Eclipse/Objects/Weapons/Guns/Ammunition/Casings/coilgun_casing.rsi
+    layers:
+    - state: base
+      map: ["enum.AmmoVisualLayers.Base"]
+  - type: Appearance
+  - type: SpentAmmoVisuals
+  - type: StaticPrice
+    price: 1
+
+- type: entity
+  id: CartridgeCoilgun
+  parent: BaseCartridgeCoilgun
+  components:
+  - type: CartridgeAmmo
+    proto: BulletCoilgun

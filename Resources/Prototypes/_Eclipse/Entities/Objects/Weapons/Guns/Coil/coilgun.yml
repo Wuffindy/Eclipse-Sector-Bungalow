@@ -1,0 +1,24 @@
+- type: entity
+  name: coil handgun
+  parent: BaseWeaponCoilgun
+  id: WeaponPistolCoilgun
+  description: Standard issue civilian coil handgun for emergencies, it has just enough firepower and shots to eliminate small threats.
+  components:
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Pistols/UllmanSmartMagnumMK5.rsi # Placeholder
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: mag-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Gun
+    fireRate: 3.5
+    selectedMode: SemiAuto
+    availableModes:
+    - Burst
+    - SemiAuto
+    burstCooldown: 0.8
+    burstFireRate: 10
+    shotsPerBurst: 3
+    soundGunshot:
+      path: /Audio/_Eclipse/Weapons/Guns/Gunshots/coilgun_fire.ogg

@@ -1,0 +1,93 @@
+- type: entity
+  id: BaseMagazineCoilgun
+  name: magazine (coil)
+  parent: [ BaseItem, RecyclableItemSteelTiny ]
+  abstract: true
+  components:
+  - type: Tag
+    tags:
+      - MagazineCoil
+  - type: BallisticAmmoProvider
+    mayTransfer: true
+    whitelist:
+      tags:
+        - CartridgeCoilgun
+    capacity: 40
+  - type: Item
+    size: Small
+  - type: ContainerContainer
+    containers:
+      ballistic-ammo: !type:Container
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Magazine/45_ACP/45_ACP_pistol_mag.rsi # Placeholder, to be replace with a coil boxes
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: MagazineVisuals
+    magState: mag
+    steps: 6
+    zeroVisible: false
+  - type: Appearance
+
+- type: entity
+  id: MagazineCoilgunPistol
+  name: pistol magazine (coil)
+  parent: BaseMagazineCoilgun
+  components:
+  - type: BallisticAmmoProvider
+    proto: CartridgeCoilgun
+    capacity: 20
+  - type: Item
+    size: Small
+    shape:
+    - 0,0,0,0
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: MagazineVisuals
+    magState: mag
+    steps: 6
+    zeroVisible: false
+  - type: Appearance
+
+- type: entity
+  id: MagazineCoilgun
+  name: magazine (coil)
+  parent: BaseMagazineCoilgun
+  components:
+  - type: BallisticAmmoProvider
+    proto: CartridgeCoilgun
+    capacity: 40
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+
+- type: entity
+  id: MagazineCoilgunBox
+  name: magazine box (coil)
+  parent: BaseMagazineCoilgun
+  components:
+  - type: BallisticAmmoProvider
+    proto: CartridgeCoilgun
+    capacity: 80
+  - type: Item
+    size: Normal
+  - type: Sprite
+    slayers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: MagazineVisuals
+    magState: mag
+    steps: 6
+    zeroVisible: false
+  - type: Appearance
